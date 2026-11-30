@@ -10,3 +10,20 @@ __pycache__/
 *.pyc
 .vscode/
 
+# Unity Build & Temporary Caches
+build_quest3_unity/[Ll]ibrary/
+build_quest3_unity/[Tt]emp/
+build_quest3_unity/[Oo]bj/
+build_quest3_unity/[Bb]uild/
+build_quest3_unity/[Bb]uilds/
+build_quest3_unity/[Ll]ogs/
+build_quest3_unity/[Uu]ser[Ss]ettings/
+build_quest3_unity/.utmp/
+build_quest3_unity/MemoryCaptures/
+
+# Quest 3 Build Outputs & Binaries
+builds_quest3/
+*.apk
+*.aab
+
+

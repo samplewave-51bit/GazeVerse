@@ -1,0 +1,42 @@
+{
+  "0.5": {
+    "baseline_accuracy": 66.67,
+    "pvrc_accuracy": 100.0,
+    "accuracy_delta": 33.33,
+    "baseline_flicker_rate": 0.01,
+    "pvrc_flicker_rate": 0.0,
+    "flicker_reduction_pct": 50.0,
+    "baseline_rag_acc": 66.67,
+    "pvrc_rag_acc": 100.0
+  },
+  "1.5": {
+    "baseline_accuracy": 65.42,
+    "pvrc_accuracy": 98.33,
+    "accuracy_delta": 32.92,
+    "baseline_flicker_rate": 0.52,
+    "pvrc_flicker_rate": 0.27,
+    "flicker_reduction_pct": 48.0,
+    "baseline_rag_acc": 65.42,
+    "pvrc_rag_acc": 98.33
+  },
+  "2.5": {
+    "baseline_accuracy": 67.5,
+    "pvrc_accuracy": 96.25,
+    "accuracy_delta": 28.75,
+    "baseline_flicker_rate": 1.18,
+    "pvrc_flicker_rate": 0.98,
+    "flicker_reduction_pct": 16.7,
+    "baseline_rag_acc": 67.5,
+    "pvrc_rag_acc": 96.25
+  },
+  "3.5": {
+    "baseline_accuracy": 64.58,
+    "pvrc_accuracy": 93.33,
+    "accuracy_delta": 28.75,
+    "baseline_flicker_rate": 1.6,
+    "pvrc_flicker_rate": 1.43,
+    "flicker_reduction_pct": 10.9,
+    "baseline_rag_acc": 64.58,
+    "pvrc_rag_acc": 93.33
+  }
+}
